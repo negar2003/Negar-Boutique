@@ -1,0 +1,25 @@
+
+HTML Tags:
+1. nav
+2. div
+3. a
+4. button
+5. img
+6. h1
+7. h2
+8. h3
+9. p
+10. section
+
+CSS Properties:
+1. color
+2. background-color
+3. margin
+4. padding
+5. display
+
+JavaScript:
+JavaScript is used to make the shopping bag interactive and update the bag count when products are added.
+
+Bootstrap:
+Bootstrap is used for responsive layouts, navigation bars, grid systems, and buttons.

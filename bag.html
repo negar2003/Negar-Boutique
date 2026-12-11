@@ -1,0 +1,114 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>My Bag | Negar Boutique</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body class="bag-page">
+
+
+<!-- Navigation Bar -->
+<nav class="navbar navbar-expand-lg boutique-navbar">
+    <div class="container">
+
+        <a class="navbar-brand" href="index.html">
+            Negar Boutique
+        </a>
+
+        <button class="navbar-toggler" type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#navbarContent"
+            aria-controls="navbarContent"
+            aria-expanded="false"
+            aria-label="Toggle navigation">
+
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarContent">
+            <ul class="navbar-nav ms-auto">
+
+                <li class="nav-item">
+                    <a class="nav-link" href="index.html">Home</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="women.html">Women</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="men.html">Men</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="kids.html">Kids</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="about.html">About Us</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="contact.html">Contact</a>
+                </li>
+
+                <li class="nav-item">
+                    <a class="nav-link" href="bag.html">
+                        Bag (<span id="bag-count">0</span>)
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    <!-- Bag Hero -->
+    <header class="bag-hero">
+        <p class="bag-eyebrow">YOUR FAVORITES, ALL IN ONE PLACE</p>
+        <h1>Shopping Bag</h1>
+        <p>Take another look at the pieces you love.</p>
+    </header>
+
+    <!-- Bag Contents -->
+    <main class="container bag-container">
+
+        <h2>Your Items</h2>
+
+        <div id="bag-items"></div>
+
+        <div class="bag-summary">
+            <h3>Shopping Summary</h3>
+
+            <div class="bag-total-row">
+                <span>Total</span>
+                <strong id="bag-total">$0.00</strong>
+            </div>
+
+            <a href="index.html" class="btn shop-button">Continue Shopping</a>
+
+<button id="place-order" class="btn order-button">
+    Place Order
+</button>
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="text-center p-4">
+        <p>© 2026 Negar Boutique. Fashion for Everyone.</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
